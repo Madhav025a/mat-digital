@@ -30,10 +30,10 @@ export function DemoReviews() {
   }, []);
   return <section className="demo-reviews section" aria-labelledby="demo-reviews-title">
     <div className="wrap demo-reviews-heading">
-      <div><span className="eyebrow"><span className="green-dot"/>CLIENT REVIEWS</span><h2 id="demo-reviews-title">A fresh perspective.<br/><em>From your industry.</em></h2><p>Real experiences. Real results. Hear what our clients have to say about working with us.</p></div>
-      <img className="demo-reviews-mark" src={googleMark.url} width="80" height="80" loading="lazy" alt="Google logo"/>
+      <div className="demo-reviews-kicker"><span className="eyebrow"><span className="green-dot"/>CLIENT REVIEWS</span><img className="demo-reviews-mark" src={googleMark.url} width="40" height="40" loading="lazy" alt="Google logo"/></div>
+      <h2 id="demo-reviews-title">A fresh perspective.<br/><em>From your industry.</em></h2><p>Real experiences. Real results. Hear what our clients have to say about working with us.</p>
     </div>
-    <div className={`demo-review-viewport ${playing ? 'is-playing' : 'is-paused'}`} data-testid="demo-review-viewport" tabIndex={0} aria-label="Demo reviews; pause to scroll through all seven companies">
+    <div className={`demo-review-viewport ${playing ? 'is-playing' : 'is-paused'}`} data-testid="demo-review-viewport" tabIndex={0} aria-label="Client reviews; pause to scroll through all seven companies">
       <div className="demo-review-track" data-testid="demo-review-track">
         {[0, 1].map(copy => <div className="demo-review-group" key={copy} aria-hidden={copy === 1 ? true : undefined}>
           {reviews.map(review => <article className="demo-review-card" key={review.company}>
@@ -44,6 +44,6 @@ export function DemoReviews() {
         </div>)}
       </div>
     </div>
-    <div className="wrap demo-reviews-controls"><button type="button" className="button outline" onClick={() => setPlaying(value => !value)}>{playing ? <Pause size={17}/> : <Play size={17}/>} {playing ? 'Pause reviews' : 'Play reviews'}</button></div>
+    <div className="wrap demo-reviews-controls"><button type="button" className="demo-review-motion" aria-label={playing ? 'Pause reviews' : 'Play reviews'} title={playing ? 'Pause reviews' : 'Play reviews'} onClick={() => setPlaying(value => !value)}>{playing ? <Pause size={16}/> : <Play size={16}/>}</button></div>
   </section>;
 }
