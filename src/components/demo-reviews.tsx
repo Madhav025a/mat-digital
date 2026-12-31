@@ -1,13 +1,6 @@
 import { useEffect, useState } from 'react';
 import { Pause, Play, Star } from 'lucide-react';
-import cedarloop from '@/assets/demo-cedarloop-logo.asset.json';
-import ridgewater from '@/assets/demo-ridgewater-logo.asset.json';
-import verdantshield from '@/assets/demo-verdantshield-logo.asset.json';
-import clearcycle from '@/assets/demo-clearcycle-logo.asset.json';
-import canopyworks from '@/assets/demo-canopyworks-logo.asset.json';
-import riverwise from '@/assets/demo-riverwise-logo.asset.json';
-import sunfield from '@/assets/demo-sunfield-logo.asset.json';
-import googleMark from '@/assets/google-mark-transparent.asset.json';
+import { cedarloop, ridgewater, verdantshield, clearcycle, canopyworks, riverwise, sunfield, googleMark } from '@/lib/media';
 
 const reviews = [
   { company: 'CedarLoop Waste Co.', industry: 'Commercial waste collection', location: 'Maryland · US', logo: cedarloop.url, quote: 'Our services finally feel easy to understand. The new quote journey gives customers a clear next step without hunting around.' },
