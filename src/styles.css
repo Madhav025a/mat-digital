@@ -16,6 +16,36 @@
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{animation:none!important;transition:none!important}}
 
 /* More readable copy, balanced booking choices, and clear contact/testimonial panels. */
+:root{--review-gold:oklch(.71 .15 78);--review-gold-soft:oklch(.97 .025 85)}
+.client-reviews{margin-bottom:80px}
+.client-reviews-heading{display:flex;justify-content:space-between;align-items:flex-end;gap:36px;margin-bottom:32px}
+.client-reviews-heading>p{max-width:390px}
+.client-project-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.client-project-card{display:flex;flex-direction:column;min-width:0;background:var(--card);border:1px solid var(--border);border-radius:12px;padding:26px}
+.client-project-card.featured{grid-column:span 2;background:var(--deep);color:var(--light)}
+.client-project-top{display:flex;align-items:center;gap:14px;margin-bottom:24px}
+.client-initials{display:grid;place-items:center;width:46px;height:46px;border-radius:50%;background:var(--secondary);color:var(--foreground);font-weight:600;flex-shrink:0}
+.client-project-label{font-size:11px;letter-spacing:1.1px;color:var(--muted-foreground);line-height:1.6}
+.featured .client-project-label,.featured>p{color:var(--dark-muted)}
+.client-project-card>h3{font-size:22px;margin-bottom:14px}
+.client-project-card>p{margin-bottom:24px}
+.client-project-scope{display:flex;align-items:center;gap:9px;margin-top:auto;color:var(--primary);font-size:14px;line-height:1.6}
+.client-project-scope svg{flex-shrink:0}
+.client-project-owner{display:grid;gap:4px;border-top:1px solid var(--border);margin-top:24px;padding-top:20px;font-size:14px}
+.client-project-owner>span{color:var(--muted-foreground);font-size:13px}
+.featured .client-project-owner{border-color:var(--dark-border)}
+.featured .client-project-owner>span{color:var(--dark-muted)}
+main .client-source-note{font-size:13px!important;margin:18px 0 30px}
+.google-reviews-panel{display:grid;grid-template-columns:190px minmax(0,1fr) auto;gap:28px;align-items:center;border:1px solid var(--border);border-radius:12px;background:var(--card);padding:28px}
+.google-review-badge{display:grid;justify-items:center;gap:10px;border:1px solid var(--review-gold);border-radius:10px;padding:18px 12px;background:var(--review-gold-soft);text-align:center;font-weight:600}
+.google-review-badge>small{font-size:11px;font-weight:400}
+.review-gold-stars{display:flex;gap:4px;color:var(--review-gold)}
+.google-reviews-copy h3{margin-bottom:10px}
+.google-reviews-copy p{margin-bottom:12px}
+.reviews-pending{display:inline-block;background:var(--secondary);border-radius:5px;padding:6px 10px;font-size:12px;color:var(--foreground);line-height:1.6}
+@media(max-width:1050px){.google-reviews-panel{grid-template-columns:180px minmax(0,1fr)}.google-reviews-panel>.text-link{grid-column:2}}
+@media(max-width:800px){.client-reviews-heading{flex-direction:column;align-items:flex-start;gap:22px}.client-project-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.client-reviews{margin-bottom:60px}}
+@media(max-width:480px){.client-project-grid{grid-template-columns:1fr}.client-project-card.featured{grid-column:auto}.client-project-card{padding:23px}.google-reviews-panel{grid-template-columns:1fr;padding:23px;gap:24px}.google-reviews-panel>.text-link{grid-column:auto}.google-review-badge{justify-self:start}.client-project-label{font-size:10px}}
 body{font-size:16px}
 main p:not(.mock-copy p):not(.enquiry-float p):not(.quote-float p):not(.old-site p):not(.new-site p){font-size:16px;line-height:1.75}
 main small{font-size:13px;line-height:1.7}

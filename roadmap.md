@@ -8,3 +8,5 @@
 - [ ] Route notifications to madhav@matdigital.in and tech@matdigital.in after a verified sender domain is configured; until then, submissions remain stored and owner-only notices use the Lovable sign-in email.
 - [ ] Add the actual website-growth sales video when the owner supplies it; the uploaded file is a client testimonial.
 - [ ] Add verified client results when supplied by the owner.
+- [x] Add five owner-confirmed client project highlights and a gold-star review panel without fabricated ratings or quotes.
+- [x] Leave Google reviews unlinked as requested; the badge clearly states that no verified reviews are connected.
