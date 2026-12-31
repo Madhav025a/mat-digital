@@ -190,3 +190,28 @@ a.testimonial-source:hover{color:var(--primary-foreground)}
 .snapshot-list .target-stat strong{font-size:30px;font-weight:700;line-height:1.2;color:var(--primary)}
 .snapshot-list .target-stat>span{font-size:14px;line-height:1.6}
 @media(max-width:480px){.performance-targets .snapshot-list>div{row-gap:12px}.snapshot-list .target-stat strong{font-size:28px}}
+
+.demo-reviews{background:var(--secondary);overflow:hidden;--demo-review-gold:oklch(.65 .14 80)}
+.demo-reviews-heading{display:flex;justify-content:space-between;align-items:flex-end;gap:28px;margin-bottom:36px}
+.demo-reviews-heading p{max-width:640px;margin-top:18px;font-size:15px}
+.demo-reviews-heading>.button{flex-shrink:0}
+.demo-review-viewport{overflow-x:auto;overscroll-behavior-x:contain;padding:4px 0 20px}
+.demo-review-viewport.is-playing{overflow-x:hidden}
+.demo-review-track{display:flex;width:max-content;animation:demo-review-chain 70s linear infinite;animation-play-state:paused;will-change:transform}
+.is-playing .demo-review-track{animation-play-state:running}
+.demo-review-viewport:hover .demo-review-track,.demo-review-viewport:focus-within .demo-review-track{animation-play-state:paused}
+.demo-review-group{display:flex;gap:20px;padding-right:20px}
+.demo-review-card{width:360px;min-height:330px;display:flex;flex-direction:column;background:var(--card);color:var(--foreground);border:1px solid var(--border);border-radius:12px;padding:26px}
+.demo-review-brand{display:grid;grid-template-columns:56px minmax(0,1fr);gap:14px;align-items:center;min-height:76px}
+.demo-review-brand img{width:56px;height:56px;object-fit:contain;border-radius:8px;background:var(--card)}
+.demo-review-brand h3{font-family:var(--font-sans);font-size:17px;letter-spacing:-.3px;line-height:1.4}
+.demo-review-brand p{font-size:13px;line-height:1.5;margin-top:5px}
+.demo-review-stars{display:flex;gap:4px;color:var(--demo-review-gold);margin:20px 0 16px}
+.demo-review-card blockquote{font-size:15px;line-height:1.8;margin:0 0 24px}
+.demo-review-label{margin-top:auto;font-size:12px;color:var(--muted-foreground);border-top:1px solid var(--border);padding-top:15px}
+@keyframes demo-review-chain{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+@media(max-width:600px){.demo-reviews-heading{flex-direction:column;align-items:flex-start}.demo-review-card{width:300px;min-height:360px;padding:22px}.demo-review-brand h3{font-size:16px}}
+@media(prefers-reduced-motion:reduce){.demo-review-track{will-change:auto}}
+/* Paused mode is a finite, manually scrollable set of the seven original reviews. */
+.is-paused .demo-review-track{animation:none;transform:none;will-change:auto}
+.is-paused .demo-review-group[aria-hidden=true]{display:none}

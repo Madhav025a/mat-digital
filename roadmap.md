@@ -22,3 +22,5 @@
 
 - [ ] Send thank-you emails for successful contact enquiries and homepage applications, including both business emails and WhatsApp; blocked until the owner configures a sending domain.
 - [x] Test both live forms: each stores its submission and sends one owner notification; two send events confirmed and test entries removed.
+
+- [x] Add seven clearly fictional industry reviews with original company logos, seamless scrolling, pause controls and reduced-motion support.
