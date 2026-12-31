@@ -74,6 +74,8 @@ main small{font-size:13px;line-height:1.7}
 .vsl-hero .video-placeholder>span{max-width:620px;font-size:14px;line-height:1.7}
 .vsl-actions{display:flex;justify-content:center;gap:14px;flex-wrap:wrap;margin-top:28px}
 .navigation a[href="/website-growth"]{color:var(--foreground)}
+.hero .booking-link,.page-hero .booking-link,.final-cta .booking-link{color:var(--light);border-color:var(--dark-border)}
+.hero .booking-link:hover,.page-hero .booking-link:hover,.final-cta .booking-link:hover{background:var(--dark-border);color:var(--light)}
 @media(max-width:1050px){.navigation{gap:12px}.header-actions .header-cta .button{font-size:11px;padding:10px 11px}.booking-grid{gap:30px}}
 @media(max-width:800px){.booking-grid{grid-template-columns:1fr;gap:28px}.booking-embed iframe{height:740px}.footer-contact{gap:14px 20px}.footer-offer .cta-pair{max-width:320px}.linkedin-media{height:430px}}
 @media(max-width:480px){.cta-pair{width:100%;display:grid;grid-template-columns:1fr;gap:10px}.header-actions .header-cta{display:inline-flex;width:auto}.header-actions .header-cta .button{font-size:10px;padding:9px 10px}.hero-ctas .cta-pair{width:100%}.footer-contact{display:grid;grid-template-columns:1fr;gap:13px}.footer-contact a{font-size:13px}.booking-embed{padding:7px}.booking-embed iframe{height:760px}.testimonial-media{height:410px}.video-media{height:min(560px,145vw);min-height:360px}.application-intro-actions .booking-link{width:100%;justify-content:center}}
