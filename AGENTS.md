@@ -33,4 +33,5 @@ use the editor.
 - Use TanStack Start file routes and shared MAT Digital UI in src/components; this keeps the nine-page funnel consistent.
 - Keep qualification schemas and scoring in src/lib/qualification.ts and test business rules in src/test; both server and browser must validate the same answers.
 - Store public form submissions only in validated server functions with the generated admin client; never grant anonymous reads of private lead data.
+- Send form emails only through src/lib/lead-email.server.ts: Lovable owner alerts when LOVABLE_API_KEY exists, otherwise the GoDaddy Node.js Hosting loopback gateway; a submission succeeds when it is saved or the business is notified, since the Cloud admin key is absent on GoDaddy.
 - Serve site media from public/media through src/lib/media.ts, not Lovable asset pointers; the site is also self-hosted where /__l5e/ URLs do not exist.
