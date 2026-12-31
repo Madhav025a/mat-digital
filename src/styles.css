@@ -173,3 +173,12 @@ a.testimonial-source:hover{color:var(--primary-foreground)}
 .logo b span{font-family:inherit;font-size:inherit;font-weight:500;letter-spacing:inherit;margin-left:5px}
 @media(max-width:1050px){.logo b,.footer-top .logo b{font-size:20px}}
 @media(max-width:600px){.logo b,.footer-top .logo b{font-size:18px;letter-spacing:-.5px}.logo b span{margin-left:4px}}
+
+/* Keep proposed goals visually separate from supplied client testimonials. */
+.performance-targets{margin-top:48px;padding-top:32px;border-top:1px solid var(--border)}
+.performance-targets>p{margin-top:12px;max-width:720px;font-size:14px}
+.performance-targets .snapshot-list{margin-top:24px}
+.snapshot-list .target-stat{display:flex;flex-direction:column;gap:4px}
+.snapshot-list .target-stat strong{font-size:30px;font-weight:700;line-height:1.2;color:var(--primary)}
+.snapshot-list .target-stat>span{font-size:14px;line-height:1.6}
+@media(max-width:480px){.performance-targets .snapshot-list>div{row-gap:12px}.snapshot-list .target-stat strong{font-size:28px}}
