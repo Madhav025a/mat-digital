@@ -167,3 +167,9 @@ a.testimonial-source:hover{color:var(--primary-foreground)}
   .footer-offer .cta-pair>.button{font-size:clamp(11px,3vw,14px);padding:12px 10px;gap:6px}
   .footer-contact{grid-template-columns:minmax(0,1fr);gap:16px}
 }
+
+/* Unified enterprise-style wordmark, keeping the supplied symbol unchanged. */
+.logo b,.footer-top .logo b{font-family:var(--font-sans);font-size:22px;font-weight:700;letter-spacing:-.65px;line-height:1.1}
+.logo b span{font-family:inherit;font-size:inherit;font-weight:500;letter-spacing:inherit;margin-left:5px}
+@media(max-width:1050px){.logo b,.footer-top .logo b{font-size:20px}}
+@media(max-width:600px){.logo b,.footer-top .logo b{font-size:18px;letter-spacing:-.5px}.logo b span{margin-left:4px}}
