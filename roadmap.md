@@ -15,3 +15,5 @@
 - [x] Align paired buttons with their text columns in shared offers, introductions, contact, and closing sections; preserve footer and popup balance.
 
 - [x] Add privacy and terms pages with footer links and current analytics disclosures.
+
+- [x] Add Local Businesses & Contractors to industry navigation, footer and the industry overview, with a dedicated page.

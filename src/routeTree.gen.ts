@@ -14,6 +14,7 @@ import { Route as AiSolutionsRouteImport } from './routes/ai-solutions'
 import { Route as ContactRouteImport } from './routes/contact'
 import { Route as EnvironmentalConsultantsRouteImport } from './routes/environmental-consultants'
 import { Route as FreeHomepageDesignRouteImport } from './routes/free-homepage-design'
+import { Route as LocalBusinessesRouteImport } from './routes/local-businesses'
 import { Route as PrivacyPolicyRouteImport } from './routes/privacy-policy'
 import { Route as ResultsRouteImport } from './routes/results'
 import { Route as TermsAndConditionsRouteImport } from './routes/terms-and-conditions'
@@ -45,6 +46,11 @@ const EnvironmentalConsultantsRoute =
 const FreeHomepageDesignRoute = FreeHomepageDesignRouteImport.update({
   id: '/free-homepage-design',
   path: '/free-homepage-design',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const LocalBusinessesRoute = LocalBusinessesRouteImport.update({
+  id: '/local-businesses',
+  path: '/local-businesses',
   getParentRoute: () => rootRouteImport,
 } as any)
 const PrivacyPolicyRoute = PrivacyPolicyRouteImport.update({
@@ -84,6 +90,7 @@ export interface FileRoutesByFullPath {
   '/contact': typeof ContactRoute
   '/environmental-consultants': typeof EnvironmentalConsultantsRoute
   '/free-homepage-design': typeof FreeHomepageDesignRoute
+  '/local-businesses': typeof LocalBusinessesRoute
   '/privacy-policy': typeof PrivacyPolicyRoute
   '/results': typeof ResultsRoute
   '/terms-and-conditions': typeof TermsAndConditionsRoute
@@ -97,6 +104,7 @@ export interface FileRoutesByTo {
   '/contact': typeof ContactRoute
   '/environmental-consultants': typeof EnvironmentalConsultantsRoute
   '/free-homepage-design': typeof FreeHomepageDesignRoute
+  '/local-businesses': typeof LocalBusinessesRoute
   '/privacy-policy': typeof PrivacyPolicyRoute
   '/results': typeof ResultsRoute
   '/terms-and-conditions': typeof TermsAndConditionsRoute
@@ -111,6 +119,7 @@ export interface FileRoutesById {
   '/contact': typeof ContactRoute
   '/environmental-consultants': typeof EnvironmentalConsultantsRoute
   '/free-homepage-design': typeof FreeHomepageDesignRoute
+  '/local-businesses': typeof LocalBusinessesRoute
   '/privacy-policy': typeof PrivacyPolicyRoute
   '/results': typeof ResultsRoute
   '/terms-and-conditions': typeof TermsAndConditionsRoute
@@ -126,6 +135,7 @@ export interface FileRouteTypes {
     | '/contact'
     | '/environmental-consultants'
     | '/free-homepage-design'
+    | '/local-businesses'
     | '/privacy-policy'
     | '/results'
     | '/terms-and-conditions'
@@ -139,6 +149,7 @@ export interface FileRouteTypes {
     | '/contact'
     | '/environmental-consultants'
     | '/free-homepage-design'
+    | '/local-businesses'
     | '/privacy-policy'
     | '/results'
     | '/terms-and-conditions'
@@ -152,6 +163,7 @@ export interface FileRouteTypes {
     | '/contact'
     | '/environmental-consultants'
     | '/free-homepage-design'
+    | '/local-businesses'
     | '/privacy-policy'
     | '/results'
     | '/terms-and-conditions'
@@ -166,6 +178,7 @@ export interface RootRouteChildren {
   ContactRoute: typeof ContactRoute
   EnvironmentalConsultantsRoute: typeof EnvironmentalConsultantsRoute
   FreeHomepageDesignRoute: typeof FreeHomepageDesignRoute
+  LocalBusinessesRoute: typeof LocalBusinessesRoute
   PrivacyPolicyRoute: typeof PrivacyPolicyRoute
   ResultsRoute: typeof ResultsRoute
   TermsAndConditionsRoute: typeof TermsAndConditionsRoute
@@ -209,6 +222,13 @@ declare module '@tanstack/react-router' {
       path: '/free-homepage-design'
       fullPath: '/free-homepage-design'
       preLoaderRoute: typeof FreeHomepageDesignRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/local-businesses': {
+      id: '/local-businesses'
+      path: '/local-businesses'
+      fullPath: '/local-businesses'
+      preLoaderRoute: typeof LocalBusinessesRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/privacy-policy': {
@@ -262,6 +282,7 @@ const rootRouteChildren: RootRouteChildren = {
   ContactRoute: ContactRoute,
   EnvironmentalConsultantsRoute: EnvironmentalConsultantsRoute,
   FreeHomepageDesignRoute: FreeHomepageDesignRoute,
+  LocalBusinessesRoute: LocalBusinessesRoute,
   PrivacyPolicyRoute: PrivacyPolicyRoute,
   ResultsRoute: ResultsRoute,
   TermsAndConditionsRoute: TermsAndConditionsRoute,
