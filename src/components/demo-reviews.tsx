@@ -7,6 +7,7 @@ import clearcycle from '@/assets/demo-clearcycle-logo.asset.json';
 import canopyworks from '@/assets/demo-canopyworks-logo.asset.json';
 import riverwise from '@/assets/demo-riverwise-logo.asset.json';
 import sunfield from '@/assets/demo-sunfield-logo.asset.json';
+import googleMark from '@/assets/google-mark-transparent.asset.json';
 
 const reviews = [
   { company: 'CedarLoop Waste Co.', industry: 'Commercial waste collection', location: 'Maryland · US', logo: cedarloop.url, quote: 'Our services finally feel easy to understand. The new quote journey gives customers a clear next step without hunting around.' },
@@ -30,7 +31,7 @@ export function DemoReviews() {
   return <section className="demo-reviews section" aria-labelledby="demo-reviews-title">
     <div className="wrap demo-reviews-heading">
       <div><span className="eyebrow"><span className="green-dot"/>DEMO INDUSTRY REVIEWS</span><h2 id="demo-reviews-title">A fresh perspective.<br/><em>From your industry.</em></h2><p>Fictional companies and sample reviews created for this demo. These are not real customer endorsements.</p></div>
-      <button type="button" className="button outline" onClick={() => setPlaying(value => !value)}>{playing ? <Pause size={17}/> : <Play size={17}/>} {playing ? 'Pause reviews' : 'Play reviews'}</button>
+      <img className="demo-reviews-mark" src={googleMark.url} width="80" height="80" loading="lazy" alt="Google logo"/>
     </div>
     <div className={`demo-review-viewport ${playing ? 'is-playing' : 'is-paused'}`} data-testid="demo-review-viewport" tabIndex={0} aria-label="Demo reviews; pause to scroll through all seven companies">
       <div className="demo-review-track" data-testid="demo-review-track">
@@ -43,5 +44,6 @@ export function DemoReviews() {
         </div>)}
       </div>
     </div>
+    <div className="wrap demo-reviews-controls"><button type="button" className="button outline" onClick={() => setPlaying(value => !value)}>{playing ? <Pause size={17}/> : <Play size={17}/>} {playing ? 'Pause reviews' : 'Play reviews'}</button></div>
   </section>;
 }

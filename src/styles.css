@@ -194,7 +194,8 @@ a.testimonial-source:hover{color:var(--primary-foreground)}
 .demo-reviews{background:var(--secondary);overflow:hidden;--demo-review-gold:oklch(.65 .14 80)}
 .demo-reviews-heading{display:flex;justify-content:space-between;align-items:flex-end;gap:28px;margin-bottom:36px}
 .demo-reviews-heading p{max-width:640px;margin-top:18px;font-size:15px}
-.demo-reviews-heading>.button{flex-shrink:0}
+.demo-reviews-mark{width:80px;height:80px;object-fit:contain;flex-shrink:0;align-self:center}
+.demo-reviews-controls{display:flex;justify-content:center;margin-top:16px}
 .demo-review-viewport{overflow-x:auto;overscroll-behavior-x:contain;padding:4px 0 20px}
 .demo-review-viewport.is-playing{overflow-x:hidden}
 .demo-review-track{display:flex;width:max-content;animation:demo-review-chain 70s linear infinite;animation-play-state:paused;will-change:transform}
