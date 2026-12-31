@@ -9,13 +9,13 @@ import riverwise from '@/assets/demo-riverwise-logo.asset.json';
 import sunfield from '@/assets/demo-sunfield-logo.asset.json';
 
 const reviews = [
-  { company: 'CedarLoop Waste Co.', industry: 'Commercial waste collection', logo: cedarloop.url, quote: 'Our services finally feel easy to understand. The new quote journey gives customers a clear next step without hunting around.' },
-  { company: 'RidgeWater Environmental', industry: 'Environmental consulting', logo: ridgewater.url, quote: 'The design makes our technical expertise approachable. It feels professional without losing the personal service our team is known for.' },
-  { company: 'VerdantShield Consulting', industry: 'Environmental compliance', logo: verdantshield.url, quote: 'Our complex services now have a straightforward structure. The mobile experience is clean, and the enquiry form asks the right questions.' },
-  { company: 'ClearCycle Disposal', industry: 'Dumpster & roll-off rental', logo: clearcycle.url, quote: 'Customers can quickly find the right container and request a quote. The website feels as organised as the service we aim to deliver.' },
-  { company: 'CanopyWorks Contractors', industry: 'Environmental contractors', logo: canopyworks.url, quote: 'The project pages give our work room to shine. We now have a confident online presence that reflects the quality of our field team.' },
-  { company: 'RiverWise Resource Recovery', industry: 'Recycling & resource recovery', logo: riverwise.url, quote: 'The team brought clarity to our recycling offer. Every page feels consistent, with useful information and a simple way to get in touch.' },
-  { company: 'Sunfield Land Services', industry: 'Land restoration & remediation', logo: sunfield.url, quote: 'The website balances our environmental mission with the practical details customers need. It is welcoming, polished and easy to navigate.' },
+  { company: 'CedarLoop Waste Co.', industry: 'Commercial waste collection', location: 'Maryland · US', logo: cedarloop.url, quote: 'Our services finally feel easy to understand. The new quote journey gives customers a clear next step without hunting around.' },
+  { company: 'RidgeWater Environmental', industry: 'Environmental consulting', location: 'Nebraska · US', logo: ridgewater.url, quote: 'The design makes our technical expertise approachable. It feels professional without losing the personal service our team is known for.' },
+  { company: 'VerdantShield Consulting', industry: 'Environmental compliance', location: 'Connecticut · US', logo: verdantshield.url, quote: 'Our complex services now have a straightforward structure. The mobile experience is clean, and the enquiry form asks the right questions.' },
+  { company: 'ClearCycle Disposal', industry: 'Dumpster & roll-off rental', location: 'Maryland · US', logo: clearcycle.url, quote: 'Customers can quickly find the right container and request a quote. The website feels as organised as the service we aim to deliver.' },
+  { company: 'CanopyWorks Contractors', industry: 'Environmental contractors', location: 'Ohio · US', logo: canopyworks.url, quote: 'The project pages give our work room to shine. We now have a confident online presence that reflects the quality of our field team.' },
+  { company: 'RiverWise Resource Recovery', industry: 'Recycling & resource recovery', location: 'California · US', logo: riverwise.url, quote: 'The team brought clarity to our recycling offer. Every page feels consistent, with useful information and a simple way to get in touch.' },
+  { company: 'Sunfield Land Services', industry: 'Land restoration & remediation', location: 'Massachusetts · US', logo: sunfield.url, quote: 'The website balances our environmental mission with the practical details customers need. It is welcoming, polished and easy to navigate.' },
 ];
 
 export function DemoReviews() {
@@ -38,7 +38,7 @@ export function DemoReviews() {
           {reviews.map(review => <article className="demo-review-card" key={review.company}>
             <div className="demo-review-brand"><img src={review.logo} width="56" height="56" loading="lazy" alt=""/><div><h3>{review.company}</h3><p>{review.industry}</p></div></div>
             <div className="demo-review-stars" aria-hidden="true">{[0, 1, 2, 3, 4].map(star => <Star key={star} size={17} fill="currentColor"/>)}</div>
-            <blockquote>“{review.quote}”</blockquote><span className="demo-review-label">Demo review · fictional company</span>
+            <blockquote>“{review.quote}”</blockquote><span className="demo-review-label">{copy === 1 && review.company === 'CedarLoop Waste Co.' ? 'Colorado · US' : copy === 1 && review.company === 'RidgeWater Environmental' ? 'Illinois · US' : review.location}</span>
           </article>)}
         </div>)}
       </div>
