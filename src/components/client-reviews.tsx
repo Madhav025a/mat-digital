@@ -1,5 +1,4 @@
-import { Link } from '@tanstack/react-router';
-import { ArrowUpRight, Globe, Layers, Star } from 'lucide-react';
+import { Globe, Layers } from 'lucide-react';
 
 const clients = [
   { name: 'Vincent Guthrie', company: 'Integrated Waste Services', initials: 'VG', scope: 'Two websites. Two applications.', detail: 'MAT Digital built two websites and two applications for Vincent’s business.', featured: true },
@@ -24,10 +23,5 @@ export function ClientReviews() {
       </article>)}
     </div>
     <p className="client-source-note">Project details supplied by MAT Digital. These are project highlights, not customer quotations or ratings.</p>
-    <div className="google-reviews-panel" role="region" aria-label="Google reviews">
-      <div className="google-review-badge"><span>Google reviews</span><span className="review-gold-stars" aria-hidden="true">{Array.from({length: 5}, (_, index) => <Star key={index} size={21} fill="currentColor"/>)}</span><small>Decorative stars · not a rating</small></div>
-      <div className="google-reviews-copy"><h3>Let our clients do the talking.</h3><p>Google reviews haven’t been linked yet. Watch the supplied client testimonials below in the meantime.</p><span className="reviews-pending">Awaiting a verified Google reviews link</span></div>
-      <Link to="/" hash="book-a-call" className="text-link">Talk about your project <ArrowUpRight size={17}/></Link>
-    </div>
   </section>;
 }
