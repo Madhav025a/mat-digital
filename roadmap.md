@@ -7,9 +7,11 @@
 - [x] Update site-wide readable text, contact links, attached logo, favicon, centered popup, and remove fixed-price claims.
 - [ ] Route notifications to madhav@matdigital.in and tech@matdigital.in after a verified sender domain is configured; until then, submissions remain stored and owner-only notices use the Lovable sign-in email.
 - [ ] Add the actual website-growth sales video when the owner supplies it; the uploaded file is a client testimonial.
-- [ ] Add verified client results when supplied by the owner.
-- [x] Add five owner-confirmed client project highlights and a gold-star review panel without fabricated ratings or quotes.
-- [x] Leave Google reviews unlinked as requested; the badge clearly states that no verified reviews are connected.
+- [x] Replace pending-result rows with factual service descriptions; no invented performance figures.
+- [x] Add five owner-confirmed client project highlights without fabricated ratings or quotes.
+- [x] Remove the unlinked Google reviews panel as requested.
 - [x] Check button visibility across all nine pages, including light/dark sections and pointer states.
 - [x] Label Vince, Kellye, and Cameron’s testimonials and verify identical video-panel dimensions on desktop, tablet, and phone.
 - [x] Align paired buttons with their text columns in shared offers, introductions, contact, and closing sections; preserve footer and popup balance.
+
+- [x] Add privacy and terms pages with footer links and current analytics disclosures.
