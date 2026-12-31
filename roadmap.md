@@ -12,3 +12,4 @@
 - [x] Leave Google reviews unlinked as requested; the badge clearly states that no verified reviews are connected.
 - [x] Check button visibility across all nine pages, including light/dark sections and pointer states.
 - [x] Label Vince, Kellye, and Cameron’s testimonials and verify identical video-panel dimensions on desktop, tablet, and phone.
+- [x] Align paired buttons with their text columns in shared offers, introductions, contact, and closing sections; preserve footer and popup balance.
