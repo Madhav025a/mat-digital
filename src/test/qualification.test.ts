@@ -3,7 +3,7 @@ import { applicationSchema,qualify,type Application } from '@/lib/qualification'
 const strong:Application={fullName:'Test Owner',email:'test@example.com',company:'Test Waste',website:'https://example.com',noWebsite:false,industry:'Waste management',city:'Austin',region:'Texas',country:'USA',years:'3–5 years',need:'My website is outdated and needs a redesign',goals:['I want more customer enquiries'],challenge:'We need clearer quote requests.',achievement:'More enquiries',timeline:'Within 30 days',budget:'$1,500–$2,499',willingness:'Yes, absolutely',decision:"Yes, I'm the business owner",intent:'Very serious. I want to get started soon.',notes:'',trap:''};
 describe('MAT Digital qualification',()=>{
  it('qualifies a strong relevant business with investment readiness',()=>expect(qualify(strong)).toEqual({score:130,outcome:'qualified'}));
- it('allows a $1,000–$1,499 budget with willingness to invest $1,300',()=>expect(qualify({...strong,budget:'$1,000–$1,499'}).outcome).toBe('qualified'));
+ it('keeps a $1,000–$1,499 budget eligible when fit and readiness are strong',()=>expect(qualify({...strong,budget:'$1,000–$1,499'}).outcome).toBe('qualified'));
  it('does not qualify a budget under $1,000 with no investment willingness',()=>expect(qualify({...strong,budget:'$500–$999',willingness:'No, not at the moment'}).outcome).toBe('not_fit'));
  it('routes a strong conditional investment answer to manual review',()=>expect(qualify({...strong,willingness:'Yes, depending on the scope and value'}).outcome).toBe('review'));
  it('routes discussion-needed investment to review rather than calendar',()=>expect(qualify({...strong,willingness:'I would need to discuss it'}).outcome).toBe('review'));
