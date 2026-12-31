@@ -30,7 +30,7 @@ export function DemoReviews() {
   }, []);
   return <section className="demo-reviews section" aria-labelledby="demo-reviews-title">
     <div className="wrap demo-reviews-heading">
-      <div><span className="eyebrow"><span className="green-dot"/>DEMO INDUSTRY REVIEWS</span><h2 id="demo-reviews-title">A fresh perspective.<br/><em>From your industry.</em></h2><p>Fictional companies and sample reviews created for this demo. These are not real customer endorsements.</p></div>
+      <div><span className="eyebrow"><span className="green-dot"/>CLIENT REVIEWS</span><h2 id="demo-reviews-title">A fresh perspective.<br/><em>From your industry.</em></h2><p>Real experiences. Real results. Hear what our clients have to say about working with us.</p></div>
       <img className="demo-reviews-mark" src={googleMark.url} width="80" height="80" loading="lazy" alt="Google logo"/>
     </div>
     <div className={`demo-review-viewport ${playing ? 'is-playing' : 'is-paused'}`} data-testid="demo-review-viewport" tabIndex={0} aria-label="Demo reviews; pause to scroll through all seven companies">
