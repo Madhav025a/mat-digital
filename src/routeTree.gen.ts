@@ -14,7 +14,9 @@ import { Route as AiSolutionsRouteImport } from './routes/ai-solutions'
 import { Route as ContactRouteImport } from './routes/contact'
 import { Route as EnvironmentalConsultantsRouteImport } from './routes/environmental-consultants'
 import { Route as FreeHomepageDesignRouteImport } from './routes/free-homepage-design'
+import { Route as PrivacyPolicyRouteImport } from './routes/privacy-policy'
 import { Route as ResultsRouteImport } from './routes/results'
+import { Route as TermsAndConditionsRouteImport } from './routes/terms-and-conditions'
 import { Route as WasteManagementRouteImport } from './routes/waste-management'
 import { Route as WebsiteGrowthRouteImport } from './routes/website-growth'
 import { Route as WebsitesRouteImport } from './routes/websites'
@@ -45,9 +47,19 @@ const FreeHomepageDesignRoute = FreeHomepageDesignRouteImport.update({
   path: '/free-homepage-design',
   getParentRoute: () => rootRouteImport,
 } as any)
+const PrivacyPolicyRoute = PrivacyPolicyRouteImport.update({
+  id: '/privacy-policy',
+  path: '/privacy-policy',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const ResultsRoute = ResultsRouteImport.update({
   id: '/results',
   path: '/results',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const TermsAndConditionsRoute = TermsAndConditionsRouteImport.update({
+  id: '/terms-and-conditions',
+  path: '/terms-and-conditions',
   getParentRoute: () => rootRouteImport,
 } as any)
 const WasteManagementRoute = WasteManagementRouteImport.update({
@@ -72,7 +84,9 @@ export interface FileRoutesByFullPath {
   '/contact': typeof ContactRoute
   '/environmental-consultants': typeof EnvironmentalConsultantsRoute
   '/free-homepage-design': typeof FreeHomepageDesignRoute
+  '/privacy-policy': typeof PrivacyPolicyRoute
   '/results': typeof ResultsRoute
+  '/terms-and-conditions': typeof TermsAndConditionsRoute
   '/waste-management': typeof WasteManagementRoute
   '/website-growth': typeof WebsiteGrowthRoute
   '/websites': typeof WebsitesRoute
@@ -83,7 +97,9 @@ export interface FileRoutesByTo {
   '/contact': typeof ContactRoute
   '/environmental-consultants': typeof EnvironmentalConsultantsRoute
   '/free-homepage-design': typeof FreeHomepageDesignRoute
+  '/privacy-policy': typeof PrivacyPolicyRoute
   '/results': typeof ResultsRoute
+  '/terms-and-conditions': typeof TermsAndConditionsRoute
   '/waste-management': typeof WasteManagementRoute
   '/website-growth': typeof WebsiteGrowthRoute
   '/websites': typeof WebsitesRoute
@@ -95,7 +111,9 @@ export interface FileRoutesById {
   '/contact': typeof ContactRoute
   '/environmental-consultants': typeof EnvironmentalConsultantsRoute
   '/free-homepage-design': typeof FreeHomepageDesignRoute
+  '/privacy-policy': typeof PrivacyPolicyRoute
   '/results': typeof ResultsRoute
+  '/terms-and-conditions': typeof TermsAndConditionsRoute
   '/waste-management': typeof WasteManagementRoute
   '/website-growth': typeof WebsiteGrowthRoute
   '/websites': typeof WebsitesRoute
@@ -108,7 +126,9 @@ export interface FileRouteTypes {
     | '/contact'
     | '/environmental-consultants'
     | '/free-homepage-design'
+    | '/privacy-policy'
     | '/results'
+    | '/terms-and-conditions'
     | '/waste-management'
     | '/website-growth'
     | '/websites'
@@ -119,7 +139,9 @@ export interface FileRouteTypes {
     | '/contact'
     | '/environmental-consultants'
     | '/free-homepage-design'
+    | '/privacy-policy'
     | '/results'
+    | '/terms-and-conditions'
     | '/waste-management'
     | '/website-growth'
     | '/websites'
@@ -130,7 +152,9 @@ export interface FileRouteTypes {
     | '/contact'
     | '/environmental-consultants'
     | '/free-homepage-design'
+    | '/privacy-policy'
     | '/results'
+    | '/terms-and-conditions'
     | '/waste-management'
     | '/website-growth'
     | '/websites'
@@ -142,7 +166,9 @@ export interface RootRouteChildren {
   ContactRoute: typeof ContactRoute
   EnvironmentalConsultantsRoute: typeof EnvironmentalConsultantsRoute
   FreeHomepageDesignRoute: typeof FreeHomepageDesignRoute
+  PrivacyPolicyRoute: typeof PrivacyPolicyRoute
   ResultsRoute: typeof ResultsRoute
+  TermsAndConditionsRoute: typeof TermsAndConditionsRoute
   WasteManagementRoute: typeof WasteManagementRoute
   WebsiteGrowthRoute: typeof WebsiteGrowthRoute
   WebsitesRoute: typeof WebsitesRoute
@@ -185,11 +211,25 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof FreeHomepageDesignRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/privacy-policy': {
+      id: '/privacy-policy'
+      path: '/privacy-policy'
+      fullPath: '/privacy-policy'
+      preLoaderRoute: typeof PrivacyPolicyRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/results': {
       id: '/results'
       path: '/results'
       fullPath: '/results'
       preLoaderRoute: typeof ResultsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/terms-and-conditions': {
+      id: '/terms-and-conditions'
+      path: '/terms-and-conditions'
+      fullPath: '/terms-and-conditions'
+      preLoaderRoute: typeof TermsAndConditionsRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/waste-management': {
@@ -222,7 +262,9 @@ const rootRouteChildren: RootRouteChildren = {
   ContactRoute: ContactRoute,
   EnvironmentalConsultantsRoute: EnvironmentalConsultantsRoute,
   FreeHomepageDesignRoute: FreeHomepageDesignRoute,
+  PrivacyPolicyRoute: PrivacyPolicyRoute,
   ResultsRoute: ResultsRoute,
+  TermsAndConditionsRoute: TermsAndConditionsRoute,
   WasteManagementRoute: WasteManagementRoute,
   WebsiteGrowthRoute: WebsiteGrowthRoute,
   WebsitesRoute: WebsitesRoute,
