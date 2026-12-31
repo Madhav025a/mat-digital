@@ -10,3 +10,5 @@
 - [ ] Add verified client results when supplied by the owner.
 - [x] Add five owner-confirmed client project highlights and a gold-star review panel without fabricated ratings or quotes.
 - [x] Leave Google reviews unlinked as requested; the badge clearly states that no verified reviews are connected.
+- [x] Check button visibility across all nine pages, including light/dark sections and pointer states.
+- [x] Label Vince, Kellye, and Cameron’s testimonials and verify identical video-panel dimensions on desktop, tablet, and phone.
