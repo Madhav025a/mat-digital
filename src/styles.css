@@ -134,3 +134,36 @@ a.testimonial-source:hover{color:var(--primary-foreground)}
 @media(max-width:480px){.cta-pair{width:100%;display:grid;grid-template-columns:1fr;gap:10px}.header-actions .header-cta{display:inline-flex;width:auto}.header-actions .header-cta .button{font-size:10px;padding:9px 10px}.hero-ctas .cta-pair{width:100%}.footer-contact{display:grid;grid-template-columns:1fr;gap:13px}.footer-contact a{font-size:13px}.booking-embed{padding:7px}.booking-embed iframe{height:760px}.application-intro-actions .booking-link{width:100%;justify-content:center}}
 
 .legal-content{max-width:900px;padding-top:56px;padding-bottom:72px;overflow-wrap:anywhere}.legal-content>p{margin-bottom:32px}.legal-content section{margin-bottom:32px}.legal-content h2{font-size:26px;letter-spacing:-.6px;margin-bottom:14px}.legal-content p+p{margin-top:14px}.legal-content a{color:var(--foreground);text-decoration:underline;text-underline-offset:4px}.footer-legal{display:flex;flex-wrap:wrap;gap:14px 24px}.footer-legal a{text-decoration:underline;text-underline-offset:3px}.snapshot-list>div>span:nth-child(3){font-size:14px;line-height:1.6}
+
+/* Keep footer rows balanced and compact header actions inside their buttons. */
+.footer-top>div{min-width:0}
+.footer-top>div>a{overflow-wrap:anywhere;line-height:1.6}
+.header-actions .header-cta .button>span{min-width:0}
+@media(max-width:1050px){
+  .footer-top{grid-template-columns:repeat(2,minmax(0,1fr));grid-template-areas:"brand brand" "explore industries" "offer offer";gap:30px 28px}
+  .footer-top>div:first-child{grid-area:brand;text-align:center}
+  .footer-top>div:first-child .logo{justify-content:center}
+  .footer-top>div:nth-child(2){grid-area:explore}
+  .footer-top>div:nth-child(3){grid-area:industries}
+  .footer-top .footer-offer{grid-area:offer;text-align:center;border-top:1px solid var(--border);padding-top:28px}
+  .footer-offer .cta-pair{max-width:420px;margin-inline:auto}
+  .footer-contact{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));align-items:start}
+  .footer-contact a{min-width:0;overflow-wrap:anywhere;line-height:1.6}
+  .footer-bottom{align-items:center;text-align:center;flex-direction:column;gap:16px}
+  .footer-legal{justify-content:center}
+}
+@media(max-width:600px){
+  .header-inner{display:grid;grid-template-columns:auto minmax(0,1fr);gap:12px;min-height:80px;height:auto;padding-block:10px}
+  .header-actions{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:8px;min-width:0}
+  .header-actions .header-cta{display:grid;width:100%;min-width:0}
+  .header-actions .header-cta .button{width:100%;max-width:none;min-width:0;white-space:normal;text-align:center;font-size:11px;line-height:1.3;padding:8px;gap:5px;min-height:48px}
+  .header-actions .header-cta .button svg{width:13px;height:13px;flex-shrink:0}
+  .menu-toggle{flex-shrink:0;padding:4px}
+  .navigation{top:100%}
+  .footer-top{gap:26px 20px}
+  .footer-top .eyebrow{font-size:11px;letter-spacing:1.1px}
+  .footer-top>div>a:not(:first-child){font-size:13px;margin-bottom:12px}
+  .footer-offer .cta-pair{max-width:100%}
+  .footer-offer .cta-pair>.button{font-size:clamp(11px,3vw,14px);padding:12px 10px;gap:6px}
+  .footer-contact{grid-template-columns:minmax(0,1fr);gap:16px}
+}

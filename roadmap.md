@@ -17,3 +17,5 @@
 - [x] Add privacy and terms pages with footer links and current analytics disclosures.
 
 - [x] Add Local Businesses & Contractors to industry navigation, footer and the industry overview, with a dedicated page.
+
+- [x] Balance footer rows on phones/tablets and contain the header homepage button text.
