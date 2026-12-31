@@ -28,3 +28,8 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Project architecture
+- Use TanStack Start file routes and shared MAT Digital UI in src/components; this keeps the nine-page funnel consistent.
+- Keep qualification schemas and scoring in src/lib/qualification.ts and test business rules in src/test; both server and browser must validate the same answers.
+- Store public form submissions only in validated server functions with the generated admin client; never grant anonymous reads of private lead data.

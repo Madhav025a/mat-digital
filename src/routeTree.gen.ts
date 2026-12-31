@@ -10,33 +10,142 @@
 
 import { Route as rootRouteImport } from './routes/__root'
 import { Route as IndexRouteImport } from './routes/index'
+import { Route as AiSolutionsRouteImport } from './routes/ai-solutions'
+import { Route as ContactRouteImport } from './routes/contact'
+import { Route as EnvironmentalConsultantsRouteImport } from './routes/environmental-consultants'
+import { Route as FreeHomepageDesignRouteImport } from './routes/free-homepage-design'
+import { Route as ResultsRouteImport } from './routes/results'
+import { Route as WasteManagementRouteImport } from './routes/waste-management'
+import { Route as WebsiteGrowthRouteImport } from './routes/website-growth'
+import { Route as WebsitesRouteImport } from './routes/websites'
 
 const IndexRoute = IndexRouteImport.update({
   id: '/',
   path: '/',
   getParentRoute: () => rootRouteImport,
 } as any)
+const AiSolutionsRoute = AiSolutionsRouteImport.update({
+  id: '/ai-solutions',
+  path: '/ai-solutions',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ContactRoute = ContactRouteImport.update({
+  id: '/contact',
+  path: '/contact',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const EnvironmentalConsultantsRoute =
+  EnvironmentalConsultantsRouteImport.update({
+    id: '/environmental-consultants',
+    path: '/environmental-consultants',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const FreeHomepageDesignRoute = FreeHomepageDesignRouteImport.update({
+  id: '/free-homepage-design',
+  path: '/free-homepage-design',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ResultsRoute = ResultsRouteImport.update({
+  id: '/results',
+  path: '/results',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const WasteManagementRoute = WasteManagementRouteImport.update({
+  id: '/waste-management',
+  path: '/waste-management',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const WebsiteGrowthRoute = WebsiteGrowthRouteImport.update({
+  id: '/website-growth',
+  path: '/website-growth',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const WebsitesRoute = WebsitesRouteImport.update({
+  id: '/websites',
+  path: '/websites',
+  getParentRoute: () => rootRouteImport,
+} as any)
 
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
+  '/ai-solutions': typeof AiSolutionsRoute
+  '/contact': typeof ContactRoute
+  '/environmental-consultants': typeof EnvironmentalConsultantsRoute
+  '/free-homepage-design': typeof FreeHomepageDesignRoute
+  '/results': typeof ResultsRoute
+  '/waste-management': typeof WasteManagementRoute
+  '/website-growth': typeof WebsiteGrowthRoute
+  '/websites': typeof WebsitesRoute
 }
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
+  '/ai-solutions': typeof AiSolutionsRoute
+  '/contact': typeof ContactRoute
+  '/environmental-consultants': typeof EnvironmentalConsultantsRoute
+  '/free-homepage-design': typeof FreeHomepageDesignRoute
+  '/results': typeof ResultsRoute
+  '/waste-management': typeof WasteManagementRoute
+  '/website-growth': typeof WebsiteGrowthRoute
+  '/websites': typeof WebsitesRoute
 }
 export interface FileRoutesById {
   __root__: typeof rootRouteImport
   '/': typeof IndexRoute
+  '/ai-solutions': typeof AiSolutionsRoute
+  '/contact': typeof ContactRoute
+  '/environmental-consultants': typeof EnvironmentalConsultantsRoute
+  '/free-homepage-design': typeof FreeHomepageDesignRoute
+  '/results': typeof ResultsRoute
+  '/waste-management': typeof WasteManagementRoute
+  '/website-growth': typeof WebsiteGrowthRoute
+  '/websites': typeof WebsitesRoute
 }
 export interface FileRouteTypes {
   fileRoutesByFullPath: FileRoutesByFullPath
-  fullPaths: '/'
+  fullPaths:
+    | '/'
+    | '/ai-solutions'
+    | '/contact'
+    | '/environmental-consultants'
+    | '/free-homepage-design'
+    | '/results'
+    | '/waste-management'
+    | '/website-growth'
+    | '/websites'
   fileRoutesByTo: FileRoutesByTo
-  to: '/'
-  id: '__root__' | '/'
+  to:
+    | '/'
+    | '/ai-solutions'
+    | '/contact'
+    | '/environmental-consultants'
+    | '/free-homepage-design'
+    | '/results'
+    | '/waste-management'
+    | '/website-growth'
+    | '/websites'
+  id:
+    | '__root__'
+    | '/'
+    | '/ai-solutions'
+    | '/contact'
+    | '/environmental-consultants'
+    | '/free-homepage-design'
+    | '/results'
+    | '/waste-management'
+    | '/website-growth'
+    | '/websites'
   fileRoutesById: FileRoutesById
 }
 export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
+  AiSolutionsRoute: typeof AiSolutionsRoute
+  ContactRoute: typeof ContactRoute
+  EnvironmentalConsultantsRoute: typeof EnvironmentalConsultantsRoute
+  FreeHomepageDesignRoute: typeof FreeHomepageDesignRoute
+  ResultsRoute: typeof ResultsRoute
+  WasteManagementRoute: typeof WasteManagementRoute
+  WebsiteGrowthRoute: typeof WebsiteGrowthRoute
+  WebsitesRoute: typeof WebsitesRoute
 }
 
 declare module '@tanstack/react-router' {
@@ -48,11 +157,75 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof IndexRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/ai-solutions': {
+      id: '/ai-solutions'
+      path: '/ai-solutions'
+      fullPath: '/ai-solutions'
+      preLoaderRoute: typeof AiSolutionsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/contact': {
+      id: '/contact'
+      path: '/contact'
+      fullPath: '/contact'
+      preLoaderRoute: typeof ContactRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/environmental-consultants': {
+      id: '/environmental-consultants'
+      path: '/environmental-consultants'
+      fullPath: '/environmental-consultants'
+      preLoaderRoute: typeof EnvironmentalConsultantsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/free-homepage-design': {
+      id: '/free-homepage-design'
+      path: '/free-homepage-design'
+      fullPath: '/free-homepage-design'
+      preLoaderRoute: typeof FreeHomepageDesignRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/results': {
+      id: '/results'
+      path: '/results'
+      fullPath: '/results'
+      preLoaderRoute: typeof ResultsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/waste-management': {
+      id: '/waste-management'
+      path: '/waste-management'
+      fullPath: '/waste-management'
+      preLoaderRoute: typeof WasteManagementRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/website-growth': {
+      id: '/website-growth'
+      path: '/website-growth'
+      fullPath: '/website-growth'
+      preLoaderRoute: typeof WebsiteGrowthRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/websites': {
+      id: '/websites'
+      path: '/websites'
+      fullPath: '/websites'
+      preLoaderRoute: typeof WebsitesRouteImport
+      parentRoute: typeof rootRouteImport
+    }
   }
 }
 
 const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
+  AiSolutionsRoute: AiSolutionsRoute,
+  ContactRoute: ContactRoute,
+  EnvironmentalConsultantsRoute: EnvironmentalConsultantsRoute,
+  FreeHomepageDesignRoute: FreeHomepageDesignRoute,
+  ResultsRoute: ResultsRoute,
+  WasteManagementRoute: WasteManagementRoute,
+  WebsiteGrowthRoute: WebsiteGrowthRoute,
+  WebsitesRoute: WebsitesRoute,
 }
 export const routeTree = rootRouteImport
   ._addFileChildren(rootRouteChildren)
