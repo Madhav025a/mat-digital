@@ -24,3 +24,6 @@
 - [x] Test both live forms: each stores its submission and sends one owner notification; two send events confirmed and test entries removed.
 
 - [x] Add seven clearly fictional industry reviews with original company logos, seamless scrolling, pause controls and reduced-motion support.
+
+- [x] Save enquiries and homepage applications in GoDaddy's hosted database when the site runs there; lists are created automatically on the first submission.
+- [ ] Owner to attach the hosted database in GoDaddy, redeploy and send one live test enquiry; the GoDaddy database itself cannot be reached from here.
