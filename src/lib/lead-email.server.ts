@@ -3,9 +3,10 @@
 const GODADDY_GATEWAY_URL = "http://127.0.0.1:2525/api/email/send";
 const REQUEST_TIMEOUT_MS = 30_000;
 const DEFAULT_RECIPIENTS = ["madhav@matdigital.in", "tech@matdigital.in"];
+const SENDER_EMAIL = "inquiries@matdigital.in";
 const WHATSAPP = "+91 88262 31174";
 
-type GatewayEmail = { to: string[]; subject: string; text: string; replyTo?: string };
+type GatewayEmail = { to: string[]; subject: string; text: string; from: string; replyTo?: string };
 
 export function ownerRecipients(): string[] {
   const configured = (process.env["CONTACT_FORM_RECIPIENT_EMAIL"] ?? "")
@@ -15,7 +16,7 @@ export function ownerRecipients(): string[] {
   return configured.length > 0 ? configured : DEFAULT_RECIPIENTS;
 }
 
-// `from` is omitted on purpose: the gateway picks the app's verified sender.
+// The sender is a fixed, verified-domain address requested by the business.
 async function sendViaGateway(email: GatewayEmail): Promise<boolean> {
   try {
     const response = await fetch(GODADDY_GATEWAY_URL, {
@@ -78,6 +79,7 @@ export async function notifyLead(lead: LeadEmail): Promise<boolean> {
   }
   const notified = await sendViaGateway({
     to: ownerRecipients(),
+    from: SENDER_EMAIL,
     subject: lead.subject,
     text: lead.text,
     replyTo: lead.submitterEmail,
@@ -86,6 +88,7 @@ export async function notifyLead(lead: LeadEmail): Promise<boolean> {
   if (notified) {
     await sendViaGateway({
       to: [lead.submitterEmail],
+      from: SENDER_EMAIL,
       subject: "Thank you for contacting MAT Digital",
       text: thankYouText(lead.kind),
       replyTo: DEFAULT_RECIPIENTS[0] ?? "madhav@matdigital.in",

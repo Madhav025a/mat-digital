@@ -4,6 +4,8 @@ import { applicationSchema, contactSchema, qualify } from './qualification';
 // Saving needs the Lovable Cloud server key, which only exists on Lovable hosting. Elsewhere the
 // submission still counts as received when the business was notified by email.
 async function save(insert:(admin:typeof import('@/integrations/supabase/client.server')['supabaseAdmin'])=>PromiseLike<{error:unknown}>):Promise<boolean>{
+ // GoDaddy has no Cloud keys; its enquiry path is email delivery below.
+ if(!process.env['SUPABASE_URL']||!process.env['SUPABASE_SERVICE_ROLE_KEY'])return false;
  try{const {supabaseAdmin}=await import('@/integrations/supabase/client.server');const {error}=await insert(supabaseAdmin);if(error)console.error('lead save failed',error);return !error}
  catch(error){console.error('lead save unavailable',error instanceof Error?error.message:String(error));return false}
 }

@@ -11,7 +11,7 @@ describe('enquiry emails on GoDaddy hosting',()=>{
   const sent=fetchMock.mock.calls.map(call=>JSON.parse(call[1].body) as {to:string[];text:string;from?:string});
   expect(sent[0]?.to).toEqual(['madhav@matdigital.in','tech@matdigital.in']);
   expect(sent[1]?.to).toEqual(['visitor@example.com']);
-  expect(sent.every(email=>email.from===undefined)).toBe(true);
+  expect(sent.every(email=>email.from==='inquiries@matdigital.in')).toBe(true);
  });
  it('reports failure when the gateway rejects the notification',async()=>{
   vi.stubEnv('LOVABLE_API_KEY','');
